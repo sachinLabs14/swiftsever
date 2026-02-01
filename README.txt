@@ -1,6 +1,9 @@
 SwiftServe v3 — PGAdmin (psycopg2) • Swiggy-like UI • Real-time Updates • Dual Video Modes
 ==========================================================================================
 
+Maintainer: sachinlabs14
+GitHub ID: sachinlabs14
+
 SwiftServe is a full-stack food delivery application featuring real-time order tracking and a modern UI.
 
 Features:

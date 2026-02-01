@@ -3,3 +3,8 @@ psycopg2-binary
 werkzeug
 flask-socketio
 eventlet
+
+# User Access & URL
+# git remote add origin https://github.com/sachinLabs14/swiftsever.git
+# git branch -M main
+# git push -u origin main
